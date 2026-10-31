@@ -13,7 +13,7 @@ Aprender JavaScript desde o básico, desenvolvendo minha lógica de programaçã
 
 ## Conteúdos estudados
 
-- [ x ] Introdução ao JavaScript
+- [x] Introdução ao JavaScript
 - [ ] Variáveis e tipos de dados
 - [ ] Operadores
 - [ ] Condições
